@@ -52,15 +52,6 @@ The project answers these 15 questions:
 14. Find the top 10 actors appearing in the most India-produced content.
 15. Categorize content descriptions containing `kill` or `violence` as Bad and all others as Good.
 
-## Repository Structure
-
-```text
-netflix-data-analysis/
-├── Netflix_Data_Analysis.sql
-├── README.md
-└── .gitignore
-```
-
 ## How to Run
 1. Install PostgreSQL and open pgAdmin or another PostgreSQL client.
 2. Create a database for the project.
