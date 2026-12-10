@@ -78,4 +78,4 @@ netflix-data-analysis/
 ## Author
 **ARSHAD KHAN**
 
-If you find this project useful, feel free to ⭐ the repository.
+If you find this project useful, feel free to the repository.
